@@ -1,0 +1,22 @@
+{
+  "name": "nitch-plugin-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "nitch": {
+    "plugin": true,
+    "entry": "src/index.ts",
+    "manifest": {
+      "id": "my-plugin",
+      "name": "My Plugin",
+      "version": "0.1.0",
+      "matches": [
+        "https://*/*",
+        "http://*/*"
+      ],
+      "permissions": [
+        "ui.render"
+      ]
+    }
+  }
+}
